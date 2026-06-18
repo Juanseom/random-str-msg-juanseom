@@ -1,0 +1,25 @@
+{
+  "name": "random-str-msg-juanseom",
+  "version": "1.0.0",
+  "description": "Random String Messages",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Juanseom/random-str-msg-juanseom.git"
+  },
+  "keywords": [],
+  "author": "Juan Sebastian Ortega <juanse.om13@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Juanseom/random-str-msg-juanseom/issues"
+  },
+  "homepage": "https://github.com/Juanseom/random-str-msg-juanseom#readme",
+  "bin": {
+    "random-str-msg-juanseom": "bin/global.js"
+  },
+  "preferGlobal": true
+}
